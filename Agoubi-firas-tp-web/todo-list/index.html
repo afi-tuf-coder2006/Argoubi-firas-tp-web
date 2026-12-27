@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Ma liste de tâches</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="page-header">
+        <p class="eyebrow">Un pas après l’autre</p>
+        <h1>Ma liste de tâches</h1>
+        <p class="intro">Organisez vos idées et gardez le cap, simplement.</p>
+      </header>
+
+      <section class="todo-card" aria-labelledby="list-heading">
+        <h2 id="list-heading" class="visually-hidden">Vos tâches</h2>
+        <form id="todo-form" class="add-form">
+          <label for="new-todo" class="visually-hidden">Nouvelle tâche</label>
+          <input
+            id="new-todo"
+            name="todo"
+            type="text"
+            maxlength="500"
+            placeholder="Que souhaitez-vous accomplir ?"
+            autocomplete="off"
+            aria-describedby="form-hint"
+          >
+          <button class="add-button" type="submit">Ajouter</button>
+        </form>
+        <p id="form-hint" class="form-hint">Appuyez sur Entrée pour ajouter une tâche.</p>
+
+        <div class="list-toolbar">
+          <p id="remaining-count" class="remaining-count" aria-live="polite">0 tâche restante</p>
+          <nav class="filters" aria-label="Filtrer les tâches">
+            <button type="button" class="filter-button is-selected" data-filter="all" aria-pressed="true">Toutes</button>
+            <button type="button" class="filter-button" data-filter="active" aria-pressed="false">Actives</button>
+            <button type="button" class="filter-button" data-filter="completed" aria-pressed="false">Terminées</button>
+          </nav>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-label="Liste des tâches"></ul>
+        <p id="empty-state" class="empty-state">Votre liste est vide. Ajoutez une première tâche pour commencer.</p>
+        <p id="status-message" class="visually-hidden" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="page-footer">
+        <p>Chaque petite étape compte.</p>
+      </footer>
+    </main>
+  </body>
+</html>

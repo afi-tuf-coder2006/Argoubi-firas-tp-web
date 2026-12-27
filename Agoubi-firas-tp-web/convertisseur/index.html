@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <a class="brand" href="#" aria-label="Convertisseur d’unités, accueil">
+        <span class="brand-mark" aria-hidden="true">↔</span>
+        <span>Mesures</span>
+      </a>
+      <span class="header-note">Simplement, avec précision.</span>
+    </header>
+
+    <section class="converter-card" aria-labelledby="page-title">
+      <div class="intro">
+        <span class="eyebrow">L’outil du quotidien</span>
+        <h1 id="page-title">Convertisseur d’unités</h1>
+        <p>Changez d’échelle en un instant. Choisissez une catégorie et vos unités, le résultat se met à jour automatiquement.</p>
+      </div>
+
+      <div class="field category-field">
+        <label for="category">Catégorie</label>
+        <select id="category" name="category">
+          <option value="length">Longueur</option>
+          <option value="mass">Masse</option>
+          <option value="temperature">Température</option>
+        </select>
+      </div>
+
+      <div class="conversion-fields">
+        <div class="field">
+          <label for="inputValue">Valeur à convertir</label>
+          <div class="input-with-unit">
+            <input id="inputValue" name="inputValue" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex. 12,5" aria-describedby="inputError">
+            <span class="input-unit" id="inputUnit">cm</span>
+          </div>
+        </div>
+
+        <div class="field unit-field">
+          <label for="fromUnit">De</label>
+          <select id="fromUnit" name="fromUnit"></select>
+        </div>
+
+        <div class="swap-wrap">
+          <span class="swap-spacer" aria-hidden="true"></span>
+          <button class="swap-button" id="swapButton" type="button" aria-label="Inverser les unités de départ et d’arrivée" title="Inverser les unités">
+            <span aria-hidden="true">⇄</span>
+          </button>
+        </div>
+
+        <div class="field unit-field">
+          <label for="toUnit">Vers</label>
+          <select id="toUnit" name="toUnit"></select>
+        </div>
+      </div>
+
+      <p class="error-message" id="inputError" role="alert" aria-live="assertive"></p>
+
+      <section class="result-panel" aria-label="Résultat de la conversion">
+        <span class="result-caption">Résultat</span>
+        <div class="result-line">
+          <output id="resultValue" for="inputValue fromUnit toUnit">—</output>
+          <span class="result-unit" id="resultUnit"></span>
+        </div>
+        <p class="result-formula" id="resultFormula" aria-live="polite">Saisissez une valeur pour commencer.</p>
+      </section>
+
+      <div class="actions">
+        <button class="clear-button" id="clearButton" type="button">
+          <span aria-hidden="true">↺</span>
+          Effacer
+        </button>
+        <span class="precision-note"><span aria-hidden="true">✓</span> Jusqu’à 4 décimales</span>
+      </div>
+    </section>
+
+    <footer class="page-footer">Les conversions sont calculées instantanément dans votre navigateur.</footer>
+  </main>
+</body>
+</html>

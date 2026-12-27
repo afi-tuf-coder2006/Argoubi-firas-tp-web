@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Le Jardin des Saveurs, une cuisine de saison et de marché à découvrir au Lac 1, Tunis.">
+  <title>Le Jardin des Saveurs — Cuisine de saison au Lac 1, Tunis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#accueil" aria-label="Le Jardin des Saveurs, accueil">
+      <span class="brand-mark" aria-hidden="true">J<span>·</span>S</span>
+      <span class="brand-name">Le Jardin<br>des Saveurs</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#a-propos">À propos</a>
+      <a class="nav-reservation" href="#reservation">Réservation <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" alt="Une table élégamment dressée pour un dîner au restaurant">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> Restaurant de saison · Lac 1, Tunis</p>
+        <h1 id="hero-title">Le Jardin<br>des <em>Saveurs</em></h1>
+        <p class="hero-intro">Le goût des belles choses, tout simplement.</p>
+        <p class="hero-description">Une cuisine généreuse, inspirée par le marché et les saisons, à partager dans un écrin de verdure au cœur de la ville.</p>
+        <a class="button button-light" href="#reservation">Réserver une table <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hero-caption">De la terre à l’assiette, avec amour.</p>
+      <a class="scroll-cue" href="#carte" aria-label="Découvrir la carte"><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="menu-section section-pad" id="carte" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Au fil des saisons</p>
+          <h2 id="menu-title">La carte <em>du moment</em></h2>
+        </div>
+        <p class="section-note">Des produits frais, des producteurs passionnés et une carte qui évolue au gré des récoltes.</p>
+      </div>
+
+      <div class="dish-grid">
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Salade colorée de légumes frais, herbes et graines" loading="lazy">
+            <span class="dish-tag">Végétarien</span>
+          </div>
+          <div class="dish-details"><div><h3>Jardin de printemps</h3><p>Asperges vertes, petits pois, chèvre frais et herbes du jardin.</p></div><span class="price">16 DT</span></div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Assiette de pâtes fraîches au pesto, tomates et herbes" loading="lazy">
+            <span class="dish-tag">Le favori</span>
+          </div>
+          <div class="dish-details"><div><h3>Pâtes fraîches du jardin</h3><p>Pâtes maison, tomates confites, basilic et parmesan affiné.</p></div><span class="price">21 DT</span></div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Soupe de légumes onctueuse servie avec des herbes" loading="lazy">
+            <span class="dish-tag">Végétarien</span>
+          </div>
+          <div class="dish-details"><div><h3>Velouté du marché</h3><p>Légumes du jour, crème légère et pain grillé au levain.</p></div><span class="price">12 DT</span></div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Viande grillée accompagnée de légumes et d’herbes" loading="lazy">
+            <span class="dish-tag">Maison</span>
+          </div>
+          <div class="dish-details"><div><h3>Volaille des Dombes</h3><p>Suprême rôti, jus au thym, pommes grenailles confites.</p></div><span class="price">25 DT</span></div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Filet de poisson délicatement cuisiné avec des légumes" loading="lazy">
+            <span class="dish-tag">Pêche du jour</span>
+          </div>
+          <div class="dish-details"><div><h3>Retour de pêche</h3><p>Poisson du jour, fenouil braisé et beurre blanc citronné.</p></div><span class="price">27 DT</span></div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image-wrap">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Dessert gourmand aux fruits frais et à la crème" loading="lazy">
+            <span class="dish-tag">Fait maison</span>
+          </div>
+          <div class="dish-details"><div><h3>Douceur de saison</h3><p>Fruits frais, crème légère à la vanille et sablé breton.</p></div><span class="price">10 DT</span></div>
+        </article>
+      </div>
+      <p class="menu-footnote">Notre équipe vous renseigne sur les allergènes et les adaptations possibles.</p>
+    </section>
+
+    <section class="about-section" id="a-propos" aria-labelledby="about-title">
+      <div class="about-photo">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="L’ambiance chaleureuse et intimiste de notre salle" loading="lazy">
+        <span class="photo-caption">Un lieu pour prendre le temps.</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow"><span></span> Notre histoire</p>
+        <h2 id="about-title">La nature<br>à notre <em>table.</em></h2>
+        <p>Au Jardin des Saveurs, nous croyons que les bons repas commencent par de bons produits. Chaque matin, notre chef imagine une cuisine sincère au fil du marché, des saisons et des rencontres.</p>
+        <p>Des producteurs voisins, une cuisine faite maison et une grande tablée où l’on se sent bien : voilà notre idée du bonheur.</p>
+        <span class="signature">À très bientôt, <span aria-hidden="true">♥</span></span>
+      </div>
+    </section>
+
+    <section class="reservation-section section-pad" id="reservation" aria-labelledby="reservation-title">
+      <div class="reservation-intro">
+        <p class="eyebrow"><span></span> Votre moment à vous</p>
+        <h2 id="reservation-title">On vous garde<br>une <em>place ?</em></h2>
+        <p>Que ce soit pour un déjeuner ensoleillé ou un dîner qui s’éternise, nous serons ravis de vous accueillir.</p>
+        <p class="reservation-aside">Pour les groupes de plus de 8 personnes, écrivez-nous à l’adresse indiquée en bas de page.</p>
+      </div>
+      <form class="reservation-form" id="reservation-form" novalidate>
+        <div class="form-field">
+          <label for="guest-name">Votre nom</label>
+          <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Ex. Camille Martin" required aria-describedby="name-error">
+          <span class="field-error" id="name-error"></span>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="booking-date">Date souhaitée</label>
+            <input id="booking-date" name="date" type="date" required aria-describedby="date-error">
+            <span class="field-error" id="date-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="guest-count">Nombre de personnes</label>
+            <input id="guest-count" name="guests" type="number" inputmode="numeric" min="1" step="1" placeholder="2" required aria-describedby="guests-error">
+            <span class="field-error" id="guests-error"></span>
+          </div>
+        </div>
+        <button class="button button-dark" type="submit">Demander une réservation <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil" aria-label="Le Jardin des Saveurs, retour à l’accueil">
+      <span class="brand-mark" aria-hidden="true">J<span>·</span>S</span>
+      <span class="brand-name">Le Jardin<br>des Saveurs</span>
+    </a>
+    <div class="footer-info">
+      <div><h2>Nous trouver</h2><p>Les Berges du Lac 1<br>Tunis, Tunisie</p><p><a href="mailto:bonjour@jardindessaveurs.example">bonjour@jardindessaveurs.example</a></p></div>
+      <div><h2>À table</h2><p>Du mardi au samedi<br>12h–14h · 19h–22h</p><p>Fermé dimanche et lundi</p></div>
+    </div>
+    <a class="back-to-top" href="#top">Retour en haut <span aria-hidden="true">↑</span></a>
+    <p class="copyright">© 2026 Le Jardin des Saveurs · Fait avec amour à Tunis</p>
+  </footer>
+</body>
+</html>

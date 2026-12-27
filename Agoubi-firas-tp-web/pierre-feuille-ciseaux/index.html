@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6fb">
+    <title>Pierre–Feuille–Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="game__header">
+        <p class="eyebrow">Le duel classique</p>
+        <h1>Pierre–Feuille–Ciseaux</h1>
+        <p class="intro">Choisissez votre coup et tentez d’être le premier à atteindre 5 points.</p>
+      </header>
+
+      <section class="scoreboard" aria-label="Scores">
+        <div class="score-card">
+          <span class="score-card__label">Vous</span>
+          <strong class="score-card__value" id="player-score">0</strong>
+        </div>
+        <span class="scoreboard__separator" aria-hidden="true">:</span>
+        <div class="score-card score-card--computer">
+          <span class="score-card__label">Ordinateur</span>
+          <strong class="score-card__value" id="computer-score">0</strong>
+        </div>
+      </section>
+
+      <section class="arena" aria-labelledby="round-title">
+        <h2 class="section-title" id="round-title">À vous de jouer</h2>
+        <div class="choices" aria-label="Choisissez votre coup">
+          <button class="choice-button" type="button" data-choice="pierre">
+            <span class="choice-button__icon" aria-hidden="true">✊</span>
+            <span>Pierre</span>
+          </button>
+          <button class="choice-button" type="button" data-choice="feuille">
+            <span class="choice-button__icon" aria-hidden="true">✋</span>
+            <span>Feuille</span>
+          </button>
+          <button class="choice-button" type="button" data-choice="ciseaux">
+            <span class="choice-button__icon" aria-hidden="true">✌️</span>
+            <span>Ciseaux</span>
+          </button>
+        </div>
+
+        <div class="round-result" id="round-result" aria-live="polite" aria-atomic="true">
+          <p class="status-message" id="status-message">Choisissez Pierre, Feuille ou Ciseaux pour commencer.</p>
+          <div class="round-details" id="round-details" hidden>
+            <p>Vous : <strong id="player-choice">—</strong></p>
+            <p>Ordinateur : <strong id="computer-choice">—</strong></p>
+            <p class="round-outcome" id="round-outcome"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="history" aria-labelledby="history-title">
+        <div class="history__heading">
+          <h2 class="section-title" id="history-title">Historique</h2>
+          <button class="reset-button" id="reset-button" type="button">Réinitialiser</button>
+        </div>
+        <ol class="history-list" id="history-list" aria-live="polite">
+          <li class="history-empty" id="history-empty">Les manches jouées apparaîtront ici.</li>
+        </ol>
+      </section>
+
+      <p class="game__footer">La partie se joue en 5 points. Bonne chance&nbsp;!</p>
+    </main>
+  </body>
+</html>
